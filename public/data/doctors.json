@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sarah Lee",
+    "specialization": "Cardiologist",
+    "image": "/images/doctor_woman.jpg",
+    "availability": "Available Today",
+    "schedule": ["2025-08-01T09:00", "2025-08-01T11:00"]
+  },
+  {
+    "id": 2,
+    "name": "Dr. Mark Smith",
+    "specialization": "Dermatologist",
+    "image": "/images/doctor_man.jpg",
+    "availability": "Fully Booked",
+    "schedule": ["2025-08-02T09:30", "2025-08-02T14:00"]
+  },
+  {
+    "id": 3,
+    "name": "Dr. Emily Johnson",
+    "specialization": "Pediatrician",
+    "image":"/images/doctor_woman.jpg",
+    "availability": "Available Today",
+    "schedule": ["2025-08-01T10:00", "2025-08-01T12:00"]
+  },
+  {
+    "id": 4,
+    "name": "Dr. David Brown",
+    "specialization": "Orthopedic Surgeon",
+    "image": "/images/doctor_man.jpg",
+    "availability": "Available Tomorrow",
+    "schedule": ["2025-08-02T09:30", "2025-08-02T14:00"]
+  },
+  {
+    "id": 5,
+    "name": "Dr. Lisa White",
+    "specialization": "General Practitioner",
+    "image": "/images/doctor_woman.jpg",
+    "availability": "Available Today",
+    "schedule": ["2025-08-01T08:30", "2025-08-01T13:00"]
+  },
+  {
+    "id": 6,
+    "name": "Dr. Naveen Raj",
+    "specialization": "ENT Specialist",
+    "image": "/images/doctor_man.jpg",
+    "availability": "Available Today",
+    "schedule": ["2025-08-01T09:30", "2025-08-01T10:30"]
+  },
+  {
+    "id": 7,
+    "name": "Dr. Rachel Adams",
+    "specialization": "Gynecologist",
+    "image": "/images/doctor_woman.jpg",
+    "availability": "Fully Booked",
+    "schedule": []
+  },
+  {
+    "id": 8,
+    "name": "Dr. Daniel Green",
+    "specialization": "Oncologist",
+    "image": "/images/doctor_man.jpg",
+    "availability": "Available Today",
+    "schedule": ["2025-08-01T11:00", "2025-08-01T12:30"]
+  },
+  {
+    "id": 9,
+    "name": "Dr. Priya Mehta",
+    "specialization": "Endocrinologist",
+    "image": "/images/doctor_woman.jpg",
+    "availability": "On Leave",
+    "schedule": ["2025-08-01T11:00", "2025-08-01T12:30"]
+  },
+  {
+    "id": 10,
+    "name": "Dr. Carlos Rivera",
+    "specialization": "Pulmonologist",
+    "image": "/images/doctor_man.jpg",
+    "availability": "Available Today",
+    "schedule": ["2025-08-01T08:30", "2025-08-01T09:30"]
+  },
+  {
+    "id": 11,
+    "name": "Dr. Olivia Brooks",
+    "specialization": "Psychiatrist",
+    "image": "/images/doctor_woman.jpg",
+    "availability": "Available Today",
+    "schedule": ["2025-08-01T10:00", "2025-08-01T12:00"]
+  },
+  {
+    "id": 12,
+    "name": "Dr. Ahmed Hussein",
+    "specialization": "Urologist",
+    "image": "/images/doctor_man.jpg",
+    "availability": "Fully Booked",
+    "schedule": ["2025-08-01T11:00", "2025-08-01T12:30"]
+  },
+  {
+    "id": 13,
+    "name": "Dr. Fiona Zhang",
+    "specialization": "Hematologist",
+    "image": "/images/doctor_woman.jpg",
+    "availability": "Available Today",
+    "schedule": ["2025-08-01T13:00", "2025-08-01T14:30"]
+  },
+  {
+    "id": 14,
+    "name": "Dr. Thomas Becker",
+    "specialization": "Gastroenterologist",
+    "image": "/images/doctor_man.jpg",
+    "availability": "Available Today",
+    "schedule": ["2025-08-01T15:00", "2025-08-01T16:30"]
+  },
+  {
+    "id": 15,
+    "name": "Dr. Meera Patel",
+    "specialization": "General Physician",
+    "image": "/images/doctor_woman.jpg",
+    "availability": "Available Today",
+    "schedule": ["2025-08-01T09:00", "2025-08-01T10:00"]
+  }
+]
+  
